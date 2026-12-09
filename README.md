@@ -407,19 +407,24 @@ A big thank you to all the researchers, authors, and contributors who have share
 Contributions are welcome! If you have any suggestions, resources, or improvements to this roadmap, please feel free to open an issue or submit a pull request.
 
 
-## channel 
-## Join OrcaCyberWeapons on Telegram!
+## Community
+## Join BinaryHardening on Telegram & Discord!
 
-Are you ready to dive into the depths of cybersecurity, reverse engineering, and advanced threat analysis? Look no further than OrcaCyberWeapons, your gateway to the world of cutting-edge security research and exploration.
+<img width="640" height="640" alt="BinaryHardening" src="https://github.com/user-attachments/assets/e9e9f175-49ea-4265-9113-fb4370f63f92" />
+
+
+Are you ready to dive into the depths of low-level binary security, software protection, reverse engineering, and advanced threat analysis? Look no further than **BinaryHardening**, your gateway to the world of cutting-edge security research and exploration.
 
 **What We Offer:**
-- **Advanced Cybersecurity Insights:** Delve into the latest trends, techniques, and strategies employed by cyber adversaries, shedding light on the vast world of malware, exploits, APTs, and cybercrime across all platforms.
-- **Reverse Engineering Expertise:** Uncover the inner workings of sophisticated malware, dissect exploit techniques, and explore the art of reverse engineering with our community of seasoned professionals and enthusiasts.
-- **Malware Development and Analysis:** Gain valuable insights into the creation, analysis, and mitigation of malware, understanding its behavior, impact, and countermeasures.
-- **APT Techniques and Defense Strategies:** Explore the realm of advanced persistent threats (APTs), dissect their tactics, and fortify your defenses against sophisticated cyber adversaries.
+- **Binary Security & Software Protection:** Explore compile-time obfuscation, virtualization, low-level hardening techniques, and defensive architectures across platforms.
+- **Reverse Engineering Expertise:** Uncover the inner workings of complex binaries, dissect exploit techniques, and explore the art of reverse engineering with our community of practitioners and enthusiasts.
+- **Malware Analysis & Threat Research:** Gain deep technical insights into malware behavior, cryptographic implementations, loader chains, and actionable detection strategies.
+- **Open-Source Tooling & Research:** Access our public repositories, technical write-ups, and proof-of-concept implementations directly on GitHub.
 
-Whether you're a seasoned cybersecurity professional, an aspiring ethical hacker, or a curious enthusiast, OrcaCyberWeapons provides a platform for in-depth discussions, practical insights, and collaborative exploration of the ever-evolving cybersecurity landscape.
+Whether you're a seasoned security researcher, a low-level developer, or a curious enthusiast, BinaryHardening provides a platform for in-depth discussions, practical insights, and collaborative exploration.
 
-Join us on Telegram and embark on a journey of discovery, knowledge sharing, and continuous learning in the realm of cybersecurity and beyond.
+Join us on Telegram for updates and research drops, and jump into our Discord server where we are active daily:
 
-[Join OrcaCyberWeapons on Telegram](https://t.me/OrcaCyberWeapons)
+* [Join BinaryHardening on Telegram](https://t.me/BinaryHardening)
+* [Join BinaryHardening on Discord](https://discord.gg/gmJJ6737Us)
+* [Explore BinaryHardening on GitHub](https://github.com/BinaryHardening)
